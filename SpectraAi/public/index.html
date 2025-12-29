@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>SpectraAI 3.0</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+  <div id="app" class="theme-neon">
+
+    <!-- PANEL LEWY — HISTORIA ROZMÓW -->
+    <aside id="sidebar">
+      <div id="logo">SpectraAI</div>
+
+      <div id="themeBox">
+        <label>Motyw:</label>
+        <select id="themeSelect">
+          <option value="neon">Spectra Neon</option>
+          <option value="light">Crystal Light</option>
+          <option value="terminal">Terminal Pro</option>
+        </select>
+      </div>
+
+      <button id="newChatBtn">+ Nowa rozmowa</button>
+
+      <div id="conversations"></div>
+    </aside>
+
+    <!-- PANEL PRAWY — CZAT -->
+    <main id="main">
+      <header id="topBar">
+        <div id="chatTitle">Nowa rozmowa</div>
+        <div id="topButtons">
+          <button id="fullscreenBtn">⛶ Pełny ekran</button>
+          <button id="externalBtn">Moja strona</button>
+        </div>
+      </header>
+
+      <section id="chat"></section>
+
+      <section id="inputBox">
+        <button id="voiceBtn">🎤 Mów</button>
+        <input id="messageInput" type="text" placeholder="Napisz wiadomość i wciśnij Enter...">
+        <button id="sendBtn">Wyślij</button>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+  <script>hljs.highlightAll();</script>
+</body>
+</html>
